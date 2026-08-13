@@ -1,4 +1,4 @@
-package week1.day01.leetcode;
+package week1.day01.concepts;
 
 import java.util.Arrays;
 import java.util.HashMap;
